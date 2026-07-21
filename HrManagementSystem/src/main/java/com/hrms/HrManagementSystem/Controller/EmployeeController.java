@@ -100,4 +100,6 @@ public class EmployeeController {
     public ResponseEntity<ApiResponse<List<String>>> getAllDepartments() {
         return ResponseEntity.ok(ApiResponse.success(employeeService.getAllDepartments()));
     }
+
+    // employe attendance....
 }
